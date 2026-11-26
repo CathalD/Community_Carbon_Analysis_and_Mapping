@@ -1,0 +1,3 @@
+"layer","method","plots","rmse_kg_m2","mae_kg_m2","bias_kg_m2","change_in_rmse"
+"elevation_m","Local Matérn",12,2.73893675566215,2.12776728362077,0.239058160422525,0
+"elevation_m","Matérn + predictor",12,2.82479866015047,2.19045472492869,0.340216426726554,0.0858619044883118

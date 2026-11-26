@@ -10,10 +10,11 @@ var settings = {
   year: 2024,
   coastal: {
     driveFolder: 'blue_carbon_coastal_predictors',
-    // Upload the coastal terrain GeoTIFF as an image asset, in metres.
-    // Upload verified tidal creek centerlines as a table asset.
-    elevationAsset: '',
-    elevationBand: 0,
+    // Elevation priority is DeltaDTM, CoNED, then NRCan CDEM.
+    deltaDtmAsset: 'projects/sat-io/open-datasets/DELTARES/deltadtm_v1-1',
+    conedAsset: 'projects/sat-io/open-datasets/NOAA/CoNED_TBDEM',
+    cdemAsset: 'NRCan/CDEM',
+    // Upload mapped tidal creek centre lines as a table asset.
     tidalCreeksAsset: '',
     creekSearchM: 20000,
     seasonStart: '2024-05-01',
@@ -249,11 +250,46 @@ function queueCoastalLayers() {
     });
   }
 
-  if (config.elevationAsset) {
-    var dem = ee.Image(config.elevationAsset).select([config.elevationBand]);
-    queueRaster(dem, 'elevation_m', {min: -5, max: 10, palette: ['234f83', 'fbebbd', '79512b']});
-  } else {
-    print('Elevation skipped. Set coastal.elevationAsset to your coastal DEM in metres.');
+  // Keep the band available if a collection has no tiles at another site.
+  function mosaicElevation(collection, band) {
+    var empty = ee.Image.constant(0).rename('elevation_m').toFloat().selfMask();
+    var tiles = collection.filterBounds(region).sort('system:index').select([band], ['elevation_m'])
+      .map(function(tile) {
+        // Remove numeric fill codes before mosaicking overlapping tiles.
+        return tile.toFloat().updateMask(
+          tile.neq(noData).and(tile.neq(-32767)).and(tile.gt(-1e30))
+        );
+      });
+    return ee.ImageCollection.fromImages([empty]).merge(tiles).mosaic();
+  }
+
+  var delta = ee.Image(config.deltaDtmAsset).select('b1').rename('elevation_m').toFloat();
+  // The v1.1 asset uses 30 m as its upper clipping value.
+  delta = delta.updateMask(delta.neq(30).and(delta.neq(noData)));
+  var coned = mosaicElevation(ee.ImageCollection(config.conedAsset), 0);
+  var cdem = mosaicElevation(ee.ImageCollection(config.cdemAsset), 'elevation');
+
+  // Fill only masked cells. Valid zero and negative elevations are retained.
+  // The preview retains EGM2008 for DeltaDTM, NAVD88 for CoNED and CGVD28 for CDEM.
+  var dem = delta.unmask(coned, false).unmask(cdem, false);
+  var demSource = delta.multiply(0).add(1)
+    .unmask(coned.multiply(0).add(2), false)
+    .unmask(cdem.multiply(0).add(3), false)
+    .rename('elevation_source');
+  print('Elevation source codes', {1: 'DeltaDTM', 2: 'CoNED', 3: 'NRCan CDEM'});
+  queueRaster(dem, 'elevation_m', {min: -5, max: 10, palette: ['234f83', 'fbebbd', '79512b']});
+  queueRaster(demSource, 'elevation_source', {min: 1, max: 3, palette: ['15803d', '2563eb', 'f59e0b']});
+
+  if (settings.localAsset) {
+    var points = standardize(ee.FeatureCollection(settings.localAsset), settings.localFields);
+    var coreElevation = dem.addBands(demSource).unmask(noData, false).reduceRegions({
+      collection: points,
+      reducer: ee.Reducer.first(),
+      crs: settings.localCrs,
+      crsTransform: transform
+    });
+    print('Elevation and source at local cores',
+      coreElevation.select(['Core ID', 'elevation_m', 'elevation_source']));
   }
 
   if (config.tidalCreeksAsset) {
