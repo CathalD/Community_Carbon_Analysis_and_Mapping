@@ -1,0 +1,2 @@
+"layer","cores_with_values","plots","distinct_core_values","grid_cells","total_grid_cells","comparison_cells","model_status"
+"elevation_m",12,12,1,7766,7766,0,"Skipped: all sampled cores have the same value"

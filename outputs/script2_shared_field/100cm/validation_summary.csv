@@ -1,0 +1,4 @@
+"layer","method","plots","rmse_kg_m2","mae_kg_m2","bias_kg_m2","change_in_rmse"
+"sentinel1_vh_db","Fixed predictor",12,3.05463616522674,2.64208661602034,0.6032920179836,0.266420433978093
+"sentinel1_vh_db","Local mean + Matérn field",12,2.78821573124864,2.31410635094865,0.347267702055811,0
+"sentinel1_vh_db","Shared field",12,3.44461652300905,2.65044371548752,0.175050195066142,0.656400791760407

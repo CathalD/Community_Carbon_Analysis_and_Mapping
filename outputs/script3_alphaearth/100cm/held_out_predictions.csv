@@ -1,0 +1,37 @@
+"plot_id","core_id","observed","model","predicted","method","error"
+"Z02-P01","Z02-BC_01",7.0502,"reference",8.35559354411636,"AlphaEarth reference",1.30539354411636
+"Z02-P01","Z02-BC_01",7.0502,"local",7.37615931566724,"Local Matérn",0.325959315667241
+"Z02-P01","Z02-BC_01",7.0502,"transfer",7.15134748057164,"AlphaEarth + local calibration",0.101147480571636
+"Z02-P02","Z02-BC_02",6.1762,"reference",8.16897418910548,"AlphaEarth reference",1.99277418910548
+"Z02-P02","Z02-BC_02",6.1762,"local",8.08181570601246,"Local Matérn",1.90561570601246
+"Z02-P02","Z02-BC_02",6.1762,"transfer",7.19922441158834,"AlphaEarth + local calibration",1.02302441158834
+"Z02-P03","Z02-BC_03",5.246,"reference",8.2241073207019,"AlphaEarth reference",2.9781073207019
+"Z02-P03","Z02-BC_03",5.246,"local",10.5311606756199,"Local Matérn",5.28516067561988
+"Z02-P03","Z02-BC_03",5.246,"transfer",9.0485481285868,"AlphaEarth + local calibration",3.8025481285868
+"Z02-P04","Z02-BC_04",5.6274,"reference",8.38207023527533,"AlphaEarth reference",2.75467023527533
+"Z02-P04","Z02-BC_04",5.6274,"local",7.44418382942901,"Local Matérn",1.81678382942901
+"Z02-P04","Z02-BC_04",5.6274,"transfer",6.0026898506041,"AlphaEarth + local calibration",0.375289850604105
+"Z02-P05","Z02-BC_05",5.2941,"reference",8.365653878788,"AlphaEarth reference",3.071553878788
+"Z02-P05","Z02-BC_05",5.2941,"local",6.8879909701532,"Local Matérn",1.59389097015319
+"Z02-P05","Z02-BC_05",5.2941,"transfer",6.65712682627365,"AlphaEarth + local calibration",1.36302682627365
+"Z02-P06","Z02-BC_06",8.3241,"reference",8.32661740669571,"AlphaEarth reference",0.00251740669571276
+"Z02-P06","Z02-BC_06",8.3241,"local",7.21148344107637,"Local Matérn",-1.11261655892363
+"Z02-P06","Z02-BC_06",8.3241,"transfer",7.09274418784611,"AlphaEarth + local calibration",-1.23135581215389
+"Z03-P01","Z03-BC_01",13.363,"reference",7.98157313339097,"AlphaEarth reference",-5.38142686660903
+"Z03-P01","Z03-BC_01",13.363,"local",8.16369942689305,"Local Matérn",-5.19930057310695
+"Z03-P01","Z03-BC_01",13.363,"transfer",8.76969014459562,"AlphaEarth + local calibration",-4.59330985540438
+"Z03-P02","Z03-BC_02",8.0519,"reference",7.77270172965858,"AlphaEarth reference",-0.279198270341421
+"Z03-P02","Z03-BC_02",8.0519,"local",11.5296835918763,"Local Matérn",3.47778359187625
+"Z03-P02","Z03-BC_02",8.0519,"transfer",12.411963431448,"AlphaEarth + local calibration",4.36006343144801
+"Z03-P03","Z03-BC_03",8.0309,"reference",7.75571217591363,"AlphaEarth reference",-0.275187824086371
+"Z03-P03","Z03-BC_03",8.0309,"local",8.87463236225982,"Local Matérn",0.843732362259816
+"Z03-P03","Z03-BC_03",8.0309,"transfer",11.4790713327775,"AlphaEarth + local calibration",3.44817133277748
+"Z03-P04","Z03-BC_04",14.1511,"reference",7.63710897660926,"AlphaEarth reference",-6.51399102339074
+"Z03-P04","Z03-BC_04",14.1511,"local",11.1971098321651,"Local Matérn",-2.95399016783486
+"Z03-P04","Z03-BC_04",14.1511,"transfer",12.9217265956874,"AlphaEarth + local calibration",-1.22937340431265
+"Z03-P05","Z03-BC_05",13.5677,"reference",7.74293902924767,"AlphaEarth reference",-5.82476097075233
+"Z03-P05","Z03-BC_05",13.5677,"local",11.3183621094122,"Local Matérn",-2.24933789058777
+"Z03-P05","Z03-BC_05",13.5677,"transfer",12.114929482415,"AlphaEarth + local calibration",-1.45277051758499
+"Z03-P06","Z03-BC_06",11.1807,"reference",8.2879807156727,"AlphaEarth reference",-2.8927192843273
+"Z03-P06","Z03-BC_06",11.1807,"local",8.83704583845107,"Local Matérn",-2.34365416154893
+"Z03-P06","Z03-BC_06",11.1807,"transfer",6.38581557409635,"AlphaEarth + local calibration",-4.79488442590365

@@ -1,0 +1,37 @@
+"layer","method","plot_id","core_id","observed","predicted","error"
+"sentinel1_vh_db","Local mean + Matérn field","Z02-P01","Z02-BC_01",7.0502,7.68805763299749,0.637857632997489
+"sentinel1_vh_db","Fixed predictor","Z02-P01","Z02-BC_01",7.0502,8.58805371860812,1.53785371860812
+"sentinel1_vh_db","Shared field","Z02-P01","Z02-BC_01",7.0502,7.18517745935487,0.13497745935487
+"sentinel1_vh_db","Local mean + Matérn field","Z02-P02","Z02-BC_02",6.1762,8.43397543395654,2.25777543395654
+"sentinel1_vh_db","Fixed predictor","Z02-P02","Z02-BC_02",6.1762,8.0779374857287,1.9017374857287
+"sentinel1_vh_db","Shared field","Z02-P02","Z02-BC_02",6.1762,6.4803110586722,0.304111058672199
+"sentinel1_vh_db","Local mean + Matérn field","Z02-P03","Z02-BC_03",5.246,9.99445329039143,4.74845329039143
+"sentinel1_vh_db","Fixed predictor","Z02-P03","Z02-BC_03",5.246,10.7953461594851,5.54934615948514
+"sentinel1_vh_db","Shared field","Z02-P03","Z02-BC_03",5.246,11.9718492411389,6.7258492411389
+"sentinel1_vh_db","Local mean + Matérn field","Z02-P04","Z02-BC_04",5.6274,7.4753845155356,1.8479845155356
+"sentinel1_vh_db","Fixed predictor","Z02-P04","Z02-BC_04",5.6274,8.66789970511735,3.04049970511735
+"sentinel1_vh_db","Shared field","Z02-P04","Z02-BC_04",5.6274,5.44974661848296,-0.17765338151704
+"sentinel1_vh_db","Local mean + Matérn field","Z02-P05","Z02-BC_05",5.2941,6.70561009129803,1.41151009129803
+"sentinel1_vh_db","Fixed predictor","Z02-P05","Z02-BC_05",5.2941,7.0796730450963,1.7855730450963
+"sentinel1_vh_db","Shared field","Z02-P05","Z02-BC_05",5.2941,6.48534745937235,1.19124745937235
+"sentinel1_vh_db","Local mean + Matérn field","Z02-P06","Z02-BC_06",8.3241,7.50936610598629,-0.81473389401371
+"sentinel1_vh_db","Fixed predictor","Z02-P06","Z02-BC_06",8.3241,5.33777718477609,-2.98632281522391
+"sentinel1_vh_db","Shared field","Z02-P06","Z02-BC_06",8.3241,6.44303609846666,-1.88106390153334
+"sentinel1_vh_db","Local mean + Matérn field","Z03-P01","Z03-BC_01",13.363,8.02522341785496,-5.33777658214504
+"sentinel1_vh_db","Fixed predictor","Z03-P01","Z03-BC_01",13.363,8.26449021125247,-5.09850978874753
+"sentinel1_vh_db","Shared field","Z03-P01","Z03-BC_01",13.363,8.61581825124006,-4.74718174875994
+"sentinel1_vh_db","Local mean + Matérn field","Z03-P02","Z03-BC_02",8.0519,12.2003540305937,4.1484540305937
+"sentinel1_vh_db","Fixed predictor","Z03-P02","Z03-BC_02",8.0519,12.4415705086901,4.38967050869013
+"sentinel1_vh_db","Shared field","Z03-P02","Z03-BC_02",8.0519,13.6837475259804,5.63184752598035
+"sentinel1_vh_db","Local mean + Matérn field","Z03-P03","Z03-BC_03",8.0309,8.94710932325399,0.916209323253993
+"sentinel1_vh_db","Fixed predictor","Z03-P03","Z03-BC_03",8.0309,9.2984911812979,1.2675911812979
+"sentinel1_vh_db","Shared field","Z03-P03","Z03-BC_03",8.0309,9.21395946825446,1.18305946825446
+"sentinel1_vh_db","Local mean + Matérn field","Z03-P04","Z03-BC_04",14.1511,12.5940843989164,-1.55701560108363
+"sentinel1_vh_db","Fixed predictor","Z03-P04","Z03-BC_04",14.1511,12.3507654027173,-1.8003345972827
+"sentinel1_vh_db","Shared field","Z03-P04","Z03-BC_04",14.1511,9.47713831620177,-4.67396168379823
+"sentinel1_vh_db","Local mean + Matérn field","Z03-P05","Z03-BC_05",13.5677,12.4787300110335,-1.08896998896646
+"sentinel1_vh_db","Fixed predictor","Z03-P05","Z03-BC_05",13.5677,13.0918017671892,-0.475898232810845
+"sentinel1_vh_db","Shared field","Z03-P05","Z03-BC_05",13.5677,10.1951995930803,-3.3725004069197
+"sentinel1_vh_db","Local mean + Matérn field","Z03-P06","Z03-BC_06",11.1807,8.17816417285178,-3.00253582714822
+"sentinel1_vh_db","Fixed predictor","Z03-P06","Z03-BC_06",11.1807,9.30899784584455,-1.87170215415545
+"sentinel1_vh_db","Shared field","Z03-P06","Z03-BC_06",11.1807,12.9625712505488,1.78187125054882

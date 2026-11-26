@@ -1,0 +1,25 @@
+"layer","method","plot_id","core_id","observed","predicted","error"
+"sentinel1_vh_db","Local Matérn","Z02-P01","Z02-BC_01",7.0502,7.24781024266587,0.197610242665869
+"sentinel1_vh_db","Matérn + predictor","Z02-P01","Z02-BC_01",7.0502,7.8086524914111,0.7584524914111
+"sentinel1_vh_db","Local Matérn","Z02-P02","Z02-BC_02",6.1762,7.67085855366818,1.49465855366818
+"sentinel1_vh_db","Matérn + predictor","Z02-P02","Z02-BC_02",6.1762,7.6121011256101,1.4359011256101
+"sentinel1_vh_db","Local Matérn","Z02-P03","Z02-BC_03",5.246,10.6387560222226,5.39275602222264
+"sentinel1_vh_db","Matérn + predictor","Z02-P03","Z02-BC_03",5.246,10.7892576732006,5.54325767320062
+"sentinel1_vh_db","Local Matérn","Z02-P04","Z02-BC_04",5.6274,6.60700021572374,0.979600215723736
+"sentinel1_vh_db","Matérn + predictor","Z02-P04","Z02-BC_04",5.6274,6.7121240663608,1.0847240663608
+"sentinel1_vh_db","Local Matérn","Z02-P05","Z02-BC_05",5.2941,6.32461654005145,1.03051654005145
+"sentinel1_vh_db","Matérn + predictor","Z02-P05","Z02-BC_05",5.2941,6.33891998157828,1.04481998157828
+"sentinel1_vh_db","Local Matérn","Z02-P06","Z02-BC_06",8.3241,7.38213748632703,-0.941962513672975
+"sentinel1_vh_db","Matérn + predictor","Z02-P06","Z02-BC_06",8.3241,5.52951011864213,-2.79458988135787
+"sentinel1_vh_db","Local Matérn","Z03-P01","Z03-BC_01",13.363,8.21199025777822,-5.15100974222178
+"sentinel1_vh_db","Matérn + predictor","Z03-P01","Z03-BC_01",13.363,7.94805065206906,-5.41494934793094
+"sentinel1_vh_db","Local Matérn","Z03-P02","Z03-BC_02",8.0519,12.3661106629385,4.31421066293845
+"sentinel1_vh_db","Matérn + predictor","Z03-P02","Z03-BC_02",8.0519,12.2869553718566,4.23505537185656
+"sentinel1_vh_db","Local Matérn","Z03-P03","Z03-BC_03",8.0309,8.82250042698945,0.791600426989453
+"sentinel1_vh_db","Matérn + predictor","Z03-P03","Z03-BC_03",8.0309,8.72251377265937,0.691613772659366
+"sentinel1_vh_db","Local Matérn","Z03-P04","Z03-BC_04",14.1511,12.1765388653821,-1.9745611346179
+"sentinel1_vh_db","Matérn + predictor","Z03-P04","Z03-BC_04",14.1511,12.0249840871057,-2.12611591289432
+"sentinel1_vh_db","Local Matérn","Z03-P05","Z03-BC_05",13.5677,12.5507693145776,-1.01693068542244
+"sentinel1_vh_db","Matérn + predictor","Z03-P05","Z03-BC_05",13.5677,12.6046927459127,-0.963007254087314
+"sentinel1_vh_db","Local Matérn","Z03-P06","Z03-BC_06",11.1807,8.93290933674561,-2.24779066325439
+"sentinel1_vh_db","Matérn + predictor","Z03-P06","Z03-BC_06",11.1807,8.89944606033233,-2.28125393966767

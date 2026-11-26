@@ -1,0 +1,3 @@
+"layer","method","plots","rmse_kg_m2","mae_kg_m2","bias_kg_m2","change_in_rmse"
+"sentinel1_vh_db","Local Matérn",12,2.73893675566215,2.12776728362077,0.239058160422525,0
+"sentinel1_vh_db","Matérn + predictor",12,2.91305033416301,2.36447840155124,0.101159012228225,0.174113578500851

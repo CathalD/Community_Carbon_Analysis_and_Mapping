@@ -1,0 +1,13 @@
+"Core ID","Plot ID","zone","habitat","data_source","reporting_depth_cm","stock_kg_m2","Stock coverage (cm)","C Stock 0-100cm","log_stock","elevation_m","sentinel1_vh_db"
+"Z02-BC_01","Z02-P01","Zone 2","Unclassified","Simulated cores",100,7.0502,100,7.0502,1.95305598521612,0,-34.3507232666016
+"Z02-BC_02","Z02-P02","Zone 2","Unclassified","Simulated cores",100,6.1762,100,6.1762,1.82070319561783,0,-36.1613540649414
+"Z02-BC_03","Z02-P03","Zone 2","Unclassified","Simulated cores",100,5.246,100,5.246,1.65746588144468,0,-37.7279739379883
+"Z02-BC_04","Z02-P04","Zone 2","Unclassified","Simulated cores",100,5.6274,100,5.6274,1.72764752376081,0,-31.1912574768066
+"Z02-BC_05","Z02-P05","Zone 2","Unclassified","Simulated cores",100,5.2941,100,5.2941,1.66659299293516,0,-35.3405914306641
+"Z02-BC_06","Z02-P06","Zone 2","Unclassified","Simulated cores",100,8.3241,100,8.3241,2.1191549219143,0,-40.0666847229004
+"Z03-BC_01","Z03-P01","Zone 3","Unclassified","Simulated cores",100,13.363,100,13.363,2.59248969379892,0,-29.4050559997559
+"Z03-BC_02","Z03-P02","Zone 3","Unclassified","Simulated cores",100,8.0519,100,8.0519,2.08590808842571,0,-34.9967803955078
+"Z03-BC_03","Z03-P03","Zone 3","Unclassified","Simulated cores",100,8.0309,100,8.0309,2.08329660137933,0,-37.304630279541
+"Z03-BC_04","Z03-P04","Zone 3","Unclassified","Simulated cores",100,14.1511,100,14.1511,2.64979235958367,0,-34.0598793029785
+"Z03-BC_05","Z03-P05","Zone 3","Unclassified","Simulated cores",100,13.5677,100,13.5677,2.60769196795604,0,-31.4853992462158
+"Z03-BC_06","Z03-P06","Zone 3","Unclassified","Simulated cores",100,11.1807,100,11.1807,2.41418907757371,0,-33.7258682250977
