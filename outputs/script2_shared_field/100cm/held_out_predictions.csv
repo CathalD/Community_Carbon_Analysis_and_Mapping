@@ -1,4 +1,40 @@
 "layer","method","plot_id","core_id","observed","predicted","error"
+"elevation_m","Local mean + Matérn field","Z02-P01","Z02-BC_01",7.0502,7.43548574328799,0.385285743287987
+"elevation_m","Fixed predictor","Z02-P01","Z02-BC_01",7.0502,7.84319115959283,0.79299115959283
+"elevation_m","Shared field","Z02-P01","Z02-BC_01",7.0502,5.88336137695561,-1.16683862304439
+"elevation_m","Local mean + Matérn field","Z02-P02","Z02-BC_02",6.1762,8.37002055231815,2.19382055231814
+"elevation_m","Fixed predictor","Z02-P02","Z02-BC_02",6.1762,9.02989829986181,2.85369829986181
+"elevation_m","Shared field","Z02-P02","Z02-BC_02",6.1762,9.80893148078417,3.63273148078417
+"elevation_m","Local mean + Matérn field","Z02-P03","Z02-BC_03",5.246,11.0729940770649,5.82699407706488
+"elevation_m","Fixed predictor","Z02-P03","Z02-BC_03",5.246,9.82144852738216,4.57544852738216
+"elevation_m","Shared field","Z02-P03","Z02-BC_03",5.246,9.02324720425532,3.77724720425532
+"elevation_m","Local mean + Matérn field","Z02-P04","Z02-BC_04",5.6274,7.32934636243778,1.70194636243778
+"elevation_m","Fixed predictor","Z02-P04","Z02-BC_04",5.6274,7.31065613000314,1.68325613000314
+"elevation_m","Shared field","Z02-P04","Z02-BC_04",5.6274,7.21844600444819,1.59104600444819
+"elevation_m","Local mean + Matérn field","Z02-P05","Z02-BC_05",5.2941,6.88294730299561,1.58884730299561
+"elevation_m","Fixed predictor","Z02-P05","Z02-BC_05",5.2941,7.24440941761594,1.95030941761594
+"elevation_m","Shared field","Z02-P05","Z02-BC_05",5.2941,6.80923850148048,1.51513850148048
+"elevation_m","Local mean + Matérn field","Z02-P06","Z02-BC_06",8.3241,7.62510132642217,-0.698998673577834
+"elevation_m","Fixed predictor","Z02-P06","Z02-BC_06",8.3241,7.02559585031878,-1.29850414968122
+"elevation_m","Shared field","Z02-P06","Z02-BC_06",8.3241,5.27769230157423,-3.04640769842577
+"elevation_m","Local mean + Matérn field","Z03-P01","Z03-BC_01",13.363,8.65718086130031,-4.70581913869968
+"elevation_m","Fixed predictor","Z03-P01","Z03-BC_01",13.363,8.42827606330284,-4.93472393669716
+"elevation_m","Shared field","Z03-P01","Z03-BC_01",13.363,9.35119828660861,-4.01180171339139
+"elevation_m","Local mean + Matérn field","Z03-P02","Z03-BC_02",8.0519,11.5952256946765,3.54332569467653
+"elevation_m","Fixed predictor","Z03-P02","Z03-BC_02",8.0519,11.8486066192604,3.79670661926041
+"elevation_m","Shared field","Z03-P02","Z03-BC_02",8.0519,10.2018754925171,2.14997549251708
+"elevation_m","Local mean + Matérn field","Z03-P03","Z03-BC_03",8.0309,9.29597889240458,1.26507889240458
+"elevation_m","Fixed predictor","Z03-P03","Z03-BC_03",8.0309,9.15640132741613,1.12550132741613
+"elevation_m","Shared field","Z03-P03","Z03-BC_03",8.0309,9.8925080352694,1.8616080352694
+"elevation_m","Local mean + Matérn field","Z03-P04","Z03-BC_04",14.1511,12.7954050326708,-1.35569496732922
+"elevation_m","Fixed predictor","Z03-P04","Z03-BC_04",14.1511,13.4208192531829,-0.730280746817114
+"elevation_m","Shared field","Z03-P04","Z03-BC_04",14.1511,9.11931923045214,-5.03178076954786
+"elevation_m","Local mean + Matérn field","Z03-P05","Z03-BC_05",13.5677,12.3031952098806,-1.26450479011943
+"elevation_m","Fixed predictor","Z03-P05","Z03-BC_05",13.5677,12.5449655039787,-1.02273449602134
+"elevation_m","Shared field","Z03-P05","Z03-BC_05",13.5677,9.15355506343201,-4.41414493656799
+"elevation_m","Local mean + Matérn field","Z03-P06","Z03-BC_06",11.1807,8.64437319776803,-2.53632680223197
+"elevation_m","Fixed predictor","Z03-P06","Z03-BC_06",11.1807,9.41121661656088,-1.76948338343912
+"elevation_m","Shared field","Z03-P06","Z03-BC_06",11.1807,9.59474312435129,-1.58595687564871
 "sentinel1_vh_db","Local mean + Matérn field","Z02-P01","Z02-BC_01",7.0502,7.68805763299749,0.637857632997489
 "sentinel1_vh_db","Fixed predictor","Z02-P01","Z02-BC_01",7.0502,8.58805371860812,1.53785371860812
 "sentinel1_vh_db","Shared field","Z02-P01","Z02-BC_01",7.0502,7.18517745935487,0.13497745935487
